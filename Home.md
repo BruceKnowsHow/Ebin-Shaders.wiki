@@ -1,3 +1,4 @@
 Welcome to the Ebin-Shaders wiki.
 
-[[images/cute-anime-bear.png]]
+![](http://puu.sh/oWYt8/16b2fd584e.png)
+
