@@ -6,7 +6,7 @@ The show() variable allows you to quickly visualize what a variable is across th
 2. Enable debugging mode in the options screen (Options > Debug)
 3. Set "Debug Shader View" to match the shader you're working in (Options > Debug)
 
-The show() command functions by assigning your variable to a global variable, which is returned at the end of the file. Because of this, if show() appears more than once in a single file, the final occurance is likely to overwrite the any others. For this reason, you must remember to remove the any calls to show() when you're done with them.
+The show() command functions by assigning your variable to a global variable, which is returned at the end of the file. Because of this, if show() appears more than once in a single file, the final occurance is likely to overwrite the any others. For this reason, **you must remember to remove the any calls to show() when you're done with them.**
 
 ## Example:
 If you wanted to visualize the reflections in composite2.fsh:
