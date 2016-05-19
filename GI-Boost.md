@@ -12,6 +12,9 @@ Thanks to the modularity of the shading functions, our GI boost implementation t
 GI Boost causes no reasonably perceptibly image difference in most situations. This is because sunlight is generally so much brighter than GI that the linear composition of the 2 light sources renders GI almost completely invisible.
 
 # Pictures
+##### Without GI Boost:
 [[images/GI-Boost_disabled.jpg]]
+##### With GI Boost:
 [[images/GI-Boost_enabled.jpg]]
+##### Exception mask:
 [[images/GI-Boost_exit-mask.jpg]]
