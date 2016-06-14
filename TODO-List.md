@@ -1,5 +1,16 @@
-- Atmospherics
-- Clouds - 3 3D's - 2 2D's
-- Water Git Gud
-- Underwater also git gud
-- Acid trip fun time
+Preliminary release:
+- Water overhaul
+ - Refraction settings
+ - Refraction/underwater visiblity based on fresnel
+- Physically based sky & fog
+- 2D Cloud plane
+- Polish & fine tuning
+
+
+Long term:
+- Water caustics (will likely be incompatible with forward shading)
+- Multiple volumetric and 2D cloudplanes for varying weather
+- Underwater volumetric fog
+- Acid shaders with custom uniform projection matrices to mitigate frustum culling
+- "Physical" camera controls for cinematic lads
+- Animation pipeline for elaborate videos
