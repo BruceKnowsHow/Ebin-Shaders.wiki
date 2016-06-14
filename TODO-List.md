@@ -1,4 +1,5 @@
 Preliminary release:
+- GI rework
 - Water overhaul
  - Refraction settings
  - Refraction/underwater visiblity based on fresnel
