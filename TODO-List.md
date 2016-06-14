@@ -13,5 +13,6 @@ Long term:
 - Multiple volumetric and 2D cloudplanes for varying weather
 - Underwater volumetric fog
 - Acid shaders with custom uniform projection matrices to mitigate frustum culling
+- Parallax Occlusion Mapping
 - "Physical" camera controls for cinematic lads
 - Animation pipeline for elaborate videos
