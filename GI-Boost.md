@@ -9,7 +9,7 @@ Thanks to the modularity of the shading functions, our GI boost implementation t
 2. The third line creates a GI brightness coefficient by multiplying the shading factors together, and then takes the complement. This creates a variable which smoothly interpolates between 0.0 (when the pixel is in sunlight) to 1.0 (when the pixel is in shade).
 3. The final line exits the GI function if the coefficient is too small
 
-GI Boost causes no reasonably perceptibly image difference in most situations. This is because sunlight is generally so much brighter than GI that the linear composition of the 2 light sources renders GI almost completely invisible.
+GI Boost causes no reasonably perceptible image difference in most situations. This is because sunlight is generally so much brighter than GI that the linear composition of the 2 light sources renders GI almost completely invisible.
 
 # Pictures
 ##### Without GI Boost:
