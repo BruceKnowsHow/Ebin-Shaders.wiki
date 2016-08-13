@@ -18,7 +18,7 @@ The texture layout is as follows (Note some features are not implemented and may
 
 ### Specular Texture  
 * R: is smoothness also known as roughness, values lye between 0.0001 - 0.9999
-* G: F0 values lye between 0.0 - 1.0
+* G: F0 values lie between 0.0 - 1.0
 * B: Emmisive, this channel will allow you to make something luminescent
 * A: This is still undecided, it will probably and up being Sub Surface amount for SSS materials such as plants, gels, and skin.  
 
