@@ -10,7 +10,7 @@ The texture layout is as follows (Note some features are not implemented and may
 ### Normal Texture  
 * RGB: This is your default normal values generated from your software
 * A/Opacity: This is your height channel used for things like parallax mapping
-  .png files have no alpha however they do have opacity.
+  .png files have no alpha however they do have opacity.  
 ### Specular Texture  
 * R: is smoothness also known as roughness, values lye between 0.0001 - 0.9999
 * G: F0 values lye between 0.0 - 1.0
