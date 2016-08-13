@@ -20,8 +20,10 @@ The texture layout is as follows (Note some features are not implemented and may
 * A: This is still undecided, it will probably and up being Sub Surface amount for SSS materials such as plants, gels, and skin.  
 
 ## Technicalities (Warning Excessive Math Below):
-This is The basics to a Phisical Model.
-![](http://1.bp.blogspot.com/-XCi7SombX6Y/Tu4SSVmuYEI/AAAAAAAAAJE/FTaLRIHcfwg/s1600/energyConservation.png)
+This is The basics to a Phisical Model.  
+
+![](http://1.bp.blogspot.com/-XCi7SombX6Y/Tu4SSVmuYEI/AAAAAAAAAJE/FTaLRIHcfwg/s1600/energyConservation.png)  
+
 N dot L is the diffuse term.
 
 Specular BRDF's generally look like this
