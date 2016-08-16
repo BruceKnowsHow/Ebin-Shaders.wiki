@@ -1,4 +1,4 @@
-# Phisically Based Materials  
+# Physically Based Materials  
 
 ## What is it
 PBM is a subdivision of PBR That describes materials reflectance at certain angles. This covers how light hits and shades the material and how the light bounces off the material. We have options in the shader for nearly every major BRDF including SGGX for specular and Oren Nayar for diffuse. These options will dramatically change the way your surfaces look in the shader so have fun tweaking them.  
@@ -23,7 +23,7 @@ The texture layout is as follows (Note some features are not implemented and may
 * A: This is still undecided, it will probably and up being Sub Surface amount for SSS materials such as plants, gels, and skin.  
 
 ## Technicalities (Warning Excessive Math Below):
-This is The basics to a Phisical Model.  
+This is The basics to a Physical Model.  
 
 ![](http://1.bp.blogspot.com/-XCi7SombX6Y/Tu4SSVmuYEI/AAAAAAAAAJE/FTaLRIHcfwg/s1600/energyConservation.png)  
 
